@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wXbUFSSxKvc=",
+  "dgSpecHash": "sg3DYo9IRs4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
+  "projectFilePath": "C:\\Users\\aleja\\Downloads\\PruebaSolucionEnviada\\FlowsTestInsttantt\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aleja\\.nuget\\packages\\awssdk.core\\3.7.100.14\\awssdk.core.3.7.100.14.nupkg.sha512",
     "C:\\Users\\aleja\\.nuget\\packages\\awssdk.securitytoken\\3.7.100.14\\awssdk.securitytoken.3.7.100.14.nupkg.sha512",

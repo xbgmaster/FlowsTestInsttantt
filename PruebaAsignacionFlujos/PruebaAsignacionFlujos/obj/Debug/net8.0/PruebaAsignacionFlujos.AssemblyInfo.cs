@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PruebaAsignacionFlujos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b882699283450d040a57ff18d6c44f1748bcd33")]
 [assembly: System.Reflection.AssemblyProductAttribute("PruebaAsignacionFlujos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PruebaAsignacionFlujos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

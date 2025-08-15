@@ -1,0 +1,51 @@
+[
+  {
+    "id": {},
+    "fieldCode": "F-0001",
+    "fieldName": "Primer nombre",
+    "fieldType": "string",
+    "isRequired": true
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0002",
+    "fieldName": "Segundo nombre",
+    "fieldType": "string",
+    "isRequired": false
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0003",
+    "fieldName": "Primer apellido",
+    "fieldType": "string",
+    "isRequired": true
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0004",
+    "fieldName": "Segundo apellido",
+    "fieldType": "string",
+    "isRequired": false
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0005",
+    "fieldName": "Tipo de documento",
+    "fieldType": "string",
+    "isRequired": true
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0006",
+    "fieldName": "Numero de documento",
+    "fieldType": "string",
+    "isRequired": true
+  },
+  {
+    "id": {},
+    "fieldCode": "F-0007",
+    "fieldName": "Correo Electronico",
+    "fieldType": "string",
+    "isRequired": true
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "FL-0001",
+    "name": "Registro de usuario",
+    "steps": [
+      {
+        "code": "STP-0001",
+        "name": "Datos basicos",
+        "inputFields": [
+          { "code": "F-0001", "name": "Primer nombre", "value": "Alejandro" },
+          { "code": "F-0002", "name": "Segundo nombre", "value": "" },
+          { "code": "F-0003", "name": "Primer apellido", "value": "Mora" },
+          { "code": "F-0004", "name": "Segundo apellido", "value": "Echeverry" },
+          { "code": "F-0005", "name": "Tipo de documento", "value": "CC" },
+          { "code": "F-0006", "name": "Numero de documento", "value": "123456789" },
+          { "code": "F-0007", "name": "Correo Electronico", "value": "xbgalejandro@gmail.com" }
+        ],
+        "outputFields": [""]
+      }
+    ]
+  },
+  {
+    "id": "FL-0002",
+    "name": "Registro de usuario",
+    "steps": [
+      {
+        "code": "STP-0001",
+        "name": "Datos basicos",
+        "inputFields": [
+          { "code": "F-0001", "name": "Primer nombre", "value": "Felipe" },
+          { "code": "F-0002", "name": "Segundo nombre", "value": "Andres" },
+          { "code": "F-0003", "name": "Primer apellido", "value": "Medina" },
+          { "code": "F-0004", "name": "Segundo apellido", "value": "Garcia" },
+          { "code": "F-0005", "name": "Tipo de documento", "value": "CC" },
+          { "code": "F-0006", "name": "Numero de documento", "value": "951753" },
+          { "code": "F-0007", "name": "Correo Electronico", "value": "xbgmaster.alejadro@gmail.com" }
+        ],
+        "outputFields": [""]
+      }
+    ]
+  }  
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "ContainingType": "FlowsController",
+    "Method": "CreateFlow",
+    "RelativePath": "api/Flows",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "flows",
+        "Type": "System.Collections.Generic.List\u00601[[PruebaAsignacionFlujos.Models.Flow, PruebaAsignacionFlujos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FlowsController",
+    "Method": "GetAllFlows",
+    "RelativePath": "api/Flows",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FlowsController",
+    "Method": "GetFlow",
+    "RelativePath": "api/Flows/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "UserFieldsController",
+    "Method": "GetAllFields",
+    "RelativePath": "api/UserFields/consultarCampos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "UserFieldsController",
+    "Method": "SeedFields",
+    "RelativePath": "api/UserFields/poblarCamposManual",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityUser",
+        "Type": "System.Collections.Generic.List\u00601[[PruebaAsignacionFlujos.Models.UserField, PruebaAsignacionFlujos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "UserFieldsController",
+    "Method": "SeedFields",
+    "RelativePath": "api/UserFields/poblarCamposPorDefecto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

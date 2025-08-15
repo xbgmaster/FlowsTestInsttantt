@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\settings\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\settings\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\repositories\\flowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\repositories\\flowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\repositories\\userfieldrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\repositories\\userfieldrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\controllers\\userfieldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\controllers\\userfieldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\controllers\\flowscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\controllers\\flowscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\models\\userfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\models\\userfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\models\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\models\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\models\\step.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\models\\step.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\models\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\models\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\pruebaasignacionflujos.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\pruebaasignacionflujos.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\models\\flow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\models\\flow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|c:\\users\\aleja\\onedrive\\desktop\\c#\\project\\app01\\pruebaasignacionflujos\\pruebaasignacionflujos\\pruebaasignacionflujos.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A8F80C3E-7B7A-4C3D-832A-567627BCB283}|PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj|solutionrelative:pruebaasignacionflujos\\pruebaasignacionflujos.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PruebaAsignacionFlujos.http",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.http",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\PruebaAsignacionFlujos.http",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.http",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\PruebaAsignacionFlujos.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-15T01:28:39.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\ValidationResult.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Models\\ValidationResult.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\ValidationResult.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Models\\ValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:38:14.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlowsController.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Controllers\\FlowsController.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Controllers\\FlowsController.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Controllers\\FlowsController.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Controllers\\FlowsController.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAAAC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:07:16.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Flow.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Flow.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Models\\Flow.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Flow.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Models\\Flow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:08:33.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlowRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Repositories\\FlowRepository.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Repositories\\FlowRepository.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Repositories\\FlowRepository.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Repositories\\FlowRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAADYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T05:46:11.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Step.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Step.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Models\\Step.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Step.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Models\\Step.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:08:45.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Field.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Field.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Models\\Field.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\Field.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Models\\Field.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:08:53.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Services\\EmailService.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:16:18.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PruebaAsignacionFlujos",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\PruebaAsignacionFlujos.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-14T07:14:36.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserField.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\UserField.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Models\\UserField.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Models\\UserField.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Models\\UserField.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T01:10:02.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\appsettings.json",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\appsettings.json",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-13T14:10:21.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Program.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Program.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:47:58.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserFieldRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Repositories\\UserFieldRepository.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Repositories\\UserFieldRepository.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Repositories\\UserFieldRepository.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Repositories\\UserFieldRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T01:12:33.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserFieldsController.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Controllers\\UserFieldsController.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Controllers\\UserFieldsController.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Controllers\\UserFieldsController.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Controllers\\UserFieldsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T02:42:19.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MongoSettings.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Settings\\MongoSettings.cs",
+              "RelativeDocumentMoniker": "PruebaAsignacionFlujos\\Settings\\MongoSettings.cs",
+              "ToolTip": "C:\\Users\\aleja\\OneDrive\\Desktop\\C#\\Project\\App01\\PruebaAsignacionFlujos\\PruebaAsignacionFlujos\\Settings\\MongoSettings.cs",
+              "RelativeToolTip": "PruebaAsignacionFlujos\\Settings\\MongoSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:09:29.119Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
